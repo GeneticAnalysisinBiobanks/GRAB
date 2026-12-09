@@ -436,12 +436,12 @@ inline const FlagDef kGeno = {
 };
 
 inline const FlagDef kMaf = {
-    "--maf", "FLOAT", "Min minor allele frequency (default: 1e-5)",
+    "--maf", "FLOAT", "Min minor allele frequency (default: 1e-4)",
     nullptr
 };
 
 inline const FlagDef kMac = {
-    "--mac", "FLOAT", "Min minor allele count (default: 10)",
+    "--mac", "FLOAT", "Min minor allele count (default: 40)",
     nullptr
 };
 

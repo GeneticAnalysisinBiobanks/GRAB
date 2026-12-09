@@ -81,8 +81,8 @@ struct Args {
     double spaCutoff = 2.0;
     double pvalCovAdjCut = 5e-5;
     double missingCutoff = 0.1;
-    double minMafCutoff = 1e-5;
-    double minMacCutoff = 10.0;
+    double minMafCutoff = 1e-4;
+    double minMacCutoff = 40.0;
     double hweCutoff = 0.0;
     // --hard-call-threshold: plink2-style dosage→hard-call cutoff used only
     // for the HWE genotype counts.  A dosage is called to its nearest integer

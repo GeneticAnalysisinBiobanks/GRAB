@@ -26,8 +26,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression zst \
@@ -81,8 +81,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1
 
@@ -105,8 +105,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1
 
@@ -140,8 +140,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression zst \
@@ -173,8 +173,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression zst \
@@ -217,8 +217,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression zst \
@@ -256,8 +256,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression zst \
@@ -288,8 +288,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression zst \
@@ -325,8 +325,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression gz \
@@ -359,8 +359,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1
 
@@ -385,8 +385,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression zst \
@@ -412,8 +412,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression zst \
@@ -468,8 +468,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression zst \
@@ -498,8 +498,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1
 
@@ -525,8 +525,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression zst \
@@ -556,8 +556,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression zst \
@@ -592,8 +592,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression gz \
@@ -642,8 +642,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression zst \
@@ -701,8 +701,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression gz \
@@ -756,8 +756,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression gz \
@@ -810,8 +810,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1
 
@@ -840,8 +840,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression gz \
@@ -887,8 +887,8 @@ build/grab2 \
   --threads 2 \
   --chunk-ksnp 8 \
   --geno 0.1 \
-  --maf 1e-5 \
-  --mac 10 \
+  --maf 1e-4 \
+  --mac 40 \
   --hwe 0 \
   --hard-call-threshold 0.1 \
   --compression zst \
@@ -1026,8 +1026,8 @@ SPAGRM_COMMON=(
   --threads 2
   --chunk-ksnp 8
   --geno 0.1
-  --maf 1e-5
-  --mac 10
+  --maf 1e-4
+  --mac 40
   --hwe 0 \
   --hard-call-threshold 0.1
   --compression zst

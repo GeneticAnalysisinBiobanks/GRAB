@@ -314,8 +314,8 @@ static void logArgsInEffect(const Args &args) {
     if (args.pvalCovAdjCut != 5e-5) std::fprintf(stderr, "  --covar-p-threshold %g\n", args.pvalCovAdjCut);
     if (args.cutoff != 0.1) std::fprintf(stderr, "  --batch-effect-p-threshold %g\n", args.cutoff);
     if (args.missingCutoff != 0.1) std::fprintf(stderr, "  --geno %g\n", args.missingCutoff);
-    if (args.minMafCutoff != 1e-5) std::fprintf(stderr, "  --maf %g\n", args.minMafCutoff);
-    if (args.minMacCutoff != 10.0) std::fprintf(stderr, "  --mac %g\n", args.minMacCutoff);
+    if (args.minMafCutoff != 1e-4) std::fprintf(stderr, "  --maf %g\n", args.minMafCutoff);
+    if (args.minMacCutoff != 40.0) std::fprintf(stderr, "  --mac %g\n", args.minMacCutoff);
     if (args.hweCutoff != 0.0) std::fprintf(stderr, "  --hwe %g\n", args.hweCutoff);
     if (args.hardCallThreshold != 0.1) std::fprintf(stderr, "  --hard-call-threshold %g\n", args.hardCallThreshold);
     if (args.seed != 0) std::fprintf(stderr, "  --seed %llu\n", (unsigned long long)args.seed);

@@ -69,8 +69,8 @@ struct SPAsqrConfig {
 
     // ── Marker QC ──────────────────────────────────────────────────────
     double missingCutoff = 0.1;
-    double minMafCutoff  = 1e-5;
-    double minMacCutoff  = 10.0;
+    double minMafCutoff  = 1e-4;
+    double minMacCutoff  = 40.0;
     double hweCutoff     = 0.0;
 
     // ── Execution ──────────────────────────────────────────────────────
